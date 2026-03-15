@@ -17,8 +17,8 @@ Contact: 13581432693@163.com
 
 | Version | File |
 |---------|------|
-| English | [Deriving the Core Foundation of Future GAI from aSimple, Non-Standard Formula](./paper_en.pdf) |
-| 中文 | [用一个甚至不是标准公式的简单公式，推演未来GAI 的核心基石.pdf](./paper_zh.pdf) |
+| English | [Deriving the Core Foundation of Future GAI from aSimple, Non-Standard Formula](./Deriving the Core Foundation of Future GAI from a Simple, Non-Standard Formula.pdf) |
+| 中文 | [用一个甚至不是标准公式的简单公式，推演未来GAI 的核心基石.pdf](./用一个甚至不是标准公式的简单公式，推演未来 GAI 的核心基石.pdf) |
 
 **DOI:** [https://doi.org/10.5281/zenodo.19024433](https://doi.org/10.5281/zenodo.19024433)
 
